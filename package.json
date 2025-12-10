@@ -1,0 +1,27 @@
+{
+  "name": "auto-type",
+  "displayName": "Auto Type",
+  "version": "1.0.0",
+  "publisher": "mojtaba",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "activationEvents": [
+    "onCommand:autoType.next"
+  ],
+  "main": "extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "autoType.next",
+        "title": "Auto Type Next Step"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "autoType.next",
+        "key": "ctrl+alt+n"
+      }
+    ]
+  }
+}
